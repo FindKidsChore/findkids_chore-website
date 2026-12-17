@@ -13,7 +13,7 @@ Website: [Tiếng Việt](https://finkidschore.site/vi) · [English](https://fin
 - Giao diện responsive, menu mobile, FAQ đóng/mở và điều hướng tab bằng phím mũi tên, Home, End.
 - Chuyển ngôn ngữ từ menu hoặc footer về đầu trang qua `#top`.
 
-Toàn bộ dữ liệu trong khu khám phá là minh họa, không gọi Backend để thay đổi tài khoản thật. Nút chính tải trực tiếp [APK Android](https://expo.dev/artifacts/eas/UmVW9s-O6WN6EhzwPUJp6dfOj-puAuQt8ghDD5rhu50.apk); nút phụ dẫn đến phần giới thiệu ứng dụng trên cùng trang. Link tải có ở đầu trang, menu mobile, phần kết và footer cho cả hai ngôn ngữ. Khi có bản APK mới, cập nhật `ANDROID_APK_URL` trong `src/components/landing/landing-page.tsx` và liên kết trong README này. Liên kết tải iOS sẽ được bổ sung sau. Trang Admin quản lý AI/LiveKit chưa triển khai; đề xuất được lưu trong [kế hoạch quản lý tích hợp](docs/plans/admin-integrations-management-plan.md).
+Toàn bộ dữ liệu trong khu khám phá là minh họa, không gọi Backend để thay đổi tài khoản thật. Nút chính tải trực tiếp [APK Android](https://expo.dev/artifacts/eas/xs44ekRb6Q2wrjygeT3EEfU83YVMlIq9rqBo-v2YaO0.apk); nút phụ dẫn đến phần giới thiệu ứng dụng trên cùng trang. Link tải có ở đầu trang, menu mobile, phần kết và footer cho cả hai ngôn ngữ. Khi có bản APK mới, cập nhật `ANDROID_APK_URL` trong `src/components/landing/landing-page.tsx` và liên kết trong README này. Liên kết tải iOS sẽ được bổ sung sau. Trang Admin quản lý AI/LiveKit chưa triển khai; đề xuất được lưu trong [kế hoạch quản lý tích hợp](docs/plans/admin-integrations-management-plan.md).
 
 ## Công nghệ
 

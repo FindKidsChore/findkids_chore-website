@@ -7,7 +7,7 @@ import { copy, type Language, type LandingCopy } from "./copy";
 import { PetPreview } from "./pet-preview";
 
 const ANDROID_APK_URL =
-  "https://expo.dev/artifacts/eas/UmVW9s-O6WN6EhzwPUJp6dfOj-puAuQt8ghDD5rhu50.apk";
+  "https://expo.dev/artifacts/eas/xs44ekRb6Q2wrjygeT3EEfU83YVMlIq9rqBo-v2YaO0.apk";
 
 type IconName =
   | "star"
