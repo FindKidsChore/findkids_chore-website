@@ -1,0 +1,22 @@
+{
+  "brand/app-icon.webp": {
+    "origin": "FINDKIDS_CHORE-MOBILE/assets/icon.png",
+    "processing": "Resized to 128x128 and converted to WebP; existing project artwork."
+  },
+  "achievements/first-step.webp": {
+    "origin": "FINDKIDS_CHORE-MOBILE/assets/achievements/01-first-step-achievement.png",
+    "processing": "Resized within 280x280 and converted to WebP; existing project artwork."
+  },
+  "achievements/hard-worker.webp": {
+    "origin": "FINDKIDS_CHORE-MOBILE/assets/achievements/03-hard-worker-achievement.png",
+    "processing": "Resized within 280x280 and converted to WebP; existing project artwork."
+  },
+  "achievements/midas-touch.webp": {
+    "origin": "FINDKIDS_CHORE-MOBILE/assets/achievements/07-midas-touch-achievement.png",
+    "processing": "Resized within 280x280 and converted to WebP; existing project artwork."
+  },
+  "fonts/nunito-variable.ttf": {
+    "origin": "https://github.com/google/fonts/tree/main/ofl/nunito",
+    "license": "SIL Open Font License 1.1; see fonts/OFL-Nunito.txt."
+  }
+}

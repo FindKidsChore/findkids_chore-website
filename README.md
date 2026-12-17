@@ -32,7 +32,7 @@ Dự án này là một ứng dụng Web độc lập (Standalone), thiết kế
 
 ### Yêu cầu môi trường
 
-- Node.js (>= 22)
+- Node.js 22.x
 - npm (>= 10)
 
 ### 1. Cài đặt các gói phụ thuộc
@@ -43,7 +43,7 @@ Tại thư mục gốc của dự án, mở Terminal / Command Prompt và chạy
 npm install
 ```
 
-*(Lưu ý: Nếu bạn sử dụng Windows PowerShell và gặp lỗi `Execution Policies`, hãy chuyển sang dùng **Command Prompt (cmd)** hoặc **Git Bash** để chạy lệnh `npm install`).*
+_(Lưu ý: Nếu bạn sử dụng Windows PowerShell và gặp lỗi `Execution Policies`, hãy chuyển sang dùng **Command Prompt (cmd)** hoặc **Git Bash** để chạy lệnh `npm install`)._
 
 ### 2. Cấu hình biến môi trường
 
@@ -61,7 +61,7 @@ Khởi động server phát triển cục bộ bằng lệnh:
 npm run dev
 ```
 
-Sau đó, hãy mở trình duyệt và truy cập vào [http://localhost:3000](http://localhost:3000) để xem ứng dụng của bạn.
+Sau đó, mở [http://localhost:5572](http://localhost:5572) để xem ứng dụng. Cả `npm run dev` và `npm start` đều dùng cổng Web `5572` mặc định; `npm start` cần chạy `npm run build` trước.
 
 ### 4. Build dự án (Production)
 
@@ -70,7 +70,17 @@ Sau đó, hãy mở trình duyệt và truy cập vào [http://localhost:3000](h
 ```bash
 npm run build
 ```
+
 Sau đó khởi chạy server production bằng:
+
 ```bash
 npm run start
 ```
+
+## Triển khai Vercel
+
+Dự án có `vercel.json` cho Next.js, dùng Node.js 22.x, cài dependencies bằng `HUSKY=0 npm ci` và build bằng `npm run build`. Commit cả `package-lock.json` để Vercel cài đúng phiên bản.
+
+Hướng dẫn chọn Root Directory, biến môi trường và kiểm tra sau triển khai nằm trong [docs/deployment/vercel.md](docs/deployment/vercel.md).
+
+Cổng `5572` dùng cho chạy local. Vercel phục vụ ứng dụng qua tên miền HTTPS và không chạy server `npm start` trên cổng này.

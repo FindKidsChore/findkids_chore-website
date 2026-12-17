@@ -1,0 +1,25 @@
+# Local dependencies and build artifacts
+node_modules/
+.next/
+.vercel/
+out/
+build/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Set environment variables in Vercel Project Settings
+.env
+.env.*
+!.env.example
+
+# Development-only files
+.agents/
+.codex/
+.impeccable/
+.husky/
+.vscode/
+.idea/
+docs/
+DESIGN.md
+PRODUCT.md

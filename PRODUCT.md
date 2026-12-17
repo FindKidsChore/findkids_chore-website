@@ -1,0 +1,37 @@
+# FindKids Chore
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Users
+
+Parents and caregivers discovering FindKids Chore and deciding whether its chore and reward workflow fits their family.
+
+## Product Purpose
+
+Introduce the family app: parents assign chores, children submit their work, parents review it, and children earn stars to redeem family-defined rewards.
+
+## Capabilities and Constraints
+
+- Confirmed in the sibling Mobile and Backend projects: family profiles, chores, photo submissions and parent approval, stars, reward redemption, reminders, and achievements.
+- This landing page supports Vietnamese and English, as requested by the user.
+- Primary calls to action lead to the app introduction on the same page. Store URLs will be supplied later.
+- No customer testimonials, user counts, store availability, prices, advertising guarantees, or public support address have been provided.
+
+## Brand Commitments
+
+FindKids Chore is the product name. Use the existing Mobile app logo. The user explicitly requests a landing page matching https://neatkid.io/ in layout and visual presentation, adapted to FindKids Chore.
+
+## Evidence on Hand
+
+- App logo: sibling Mobile project, assets/icon.png.
+- Achievement images: sibling Mobile project, assets/achievements/.
+- Source reference: NeatKid, inspected at desktop and mobile sizes. It is a visual reference, not evidence for FindKids Chore claims.
+- Interface previews on this page use illustrative family and task data and must be labeled as previews.
+
+## Accessibility & Inclusion
+
+Both languages must be complete, with Vietnamese diacritics, keyboard navigation, visible focus, and responsive layouts.
