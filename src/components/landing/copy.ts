@@ -4,6 +4,7 @@ export const copy = {
   vi: {
     nav: ["Tính năng", "Khám phá app", "Hỏi đáp"],
     start: "Khám phá ứng dụng",
+    downloadAndroid: "Tải APK Android",
     menu: "Mở menu",
     closeMenu: "Đóng menu",
     skip: "Đến nội dung chính",
@@ -98,7 +99,7 @@ export const copy = {
       },
       {
         q: "Có thể tải ứng dụng ở đâu?",
-        a: "Liên kết tải Android và iOS sẽ được bổ sung tại đây. Trong lúc chờ, bạn có thể khám phá phần giới thiệu tương tác ngay trên trang này.",
+        a: "Bạn có thể tải bản Android dưới dạng tệp APK bằng nút “Tải APK Android” trên trang này, rồi mở tệp trên điện thoại Android để cài đặt. Liên kết tải iOS sẽ được bổ sung sau.",
       },
     ],
     closingTitle: "Bắt đầu từ một việc nhỏ, cùng nhau.",
@@ -166,6 +167,7 @@ export const copy = {
   en: {
     nav: ["Features", "Explore the app", "FAQ"],
     start: "Explore the app",
+    downloadAndroid: "Download Android APK",
     menu: "Open menu",
     closeMenu: "Close menu",
     skip: "Skip to main content",
@@ -260,7 +262,7 @@ export const copy = {
       },
       {
         q: "Where can I download the app?",
-        a: "Android and iOS download links will be added here. For now, you can explore the interactive app introduction on this page.",
+        a: "Use the “Download Android APK” button on this page, then open the downloaded APK on your Android phone to install the app. An iOS download link will be added later.",
       },
     ],
     closingTitle: "Start small. Grow together.",

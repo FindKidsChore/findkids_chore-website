@@ -6,10 +6,14 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { copy, type Language, type LandingCopy } from "./copy";
 import { PetPreview } from "./pet-preview";
 
+const ANDROID_APK_URL =
+  "https://expo.dev/artifacts/eas/UmVW9s-O6WN6EhzwPUJp6dfOj-puAuQt8ghDD5rhu50.apk";
+
 type IconName =
   | "star"
   | "check"
   | "arrow"
+  | "download"
   | "chevron"
   | "menu"
   | "close"
@@ -32,6 +36,7 @@ const paths: Record<IconName, ReactNode> = {
     <path d="m12 3 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.6l6.2-.9L12 3Z" />
   ),
   check: <path d="m5 12 4 4L19 6" />,
+  download: <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" />,
   arrow: (
     <>
       <path d="M4 12h16m-6-6 6 6-6 6" />
@@ -527,8 +532,11 @@ export function LandingPage({ language }: { language: Language }) {
                 EN
               </Link>
             </div>
-            <a className="button button-primary header-cta" href="#explore">
-              {text.start}
+            <a
+              className="button button-primary header-cta"
+              href={ANDROID_APK_URL}
+            >
+              {text.downloadAndroid}
             </a>
             <button
               className="menu-toggle"
@@ -558,6 +566,10 @@ export function LandingPage({ language }: { language: Language }) {
                 <Icon name="arrow" />
               </a>
             ))}
+            <a href={ANDROID_APK_URL} onClick={() => setMenuOpen(false)}>
+              {text.downloadAndroid}
+              <Icon name="download" />
+            </a>
           </nav>
         )}
       </header>
@@ -575,13 +587,13 @@ export function LandingPage({ language }: { language: Language }) {
               <a
                 className="button button-primary"
                 id="primary-action"
-                href="#explore"
+                href={ANDROID_APK_URL}
               >
-                {text.start}
-                <Icon name="arrow" />
+                {text.downloadAndroid}
+                <Icon name="download" />
               </a>
-              <a className="button button-secondary" href="#features">
-                {text.seeHow}
+              <a className="button button-secondary" href="#explore">
+                {text.start}
                 <Icon name="chevron" />
               </a>
             </div>
@@ -770,9 +782,9 @@ export function LandingPage({ language }: { language: Language }) {
             </div>
             <h2 id="closing-title">{text.closingTitle}</h2>
             <p>{text.closingBody}</p>
-            <a className="button button-primary" href="#explore">
-              {text.start}
-              <Icon name="arrow" />
+            <a className="button button-primary" href={ANDROID_APK_URL}>
+              {text.downloadAndroid}
+              <Icon name="download" />
             </a>
           </div>
         </section>
@@ -794,6 +806,7 @@ export function LandingPage({ language }: { language: Language }) {
                     {label}
                   </a>
                 ))}
+                <a href={ANDROID_APK_URL}>{text.downloadAndroid}</a>
               </div>
               <div>
                 <h3>{text.language}</h3>

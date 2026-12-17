@@ -18,7 +18,7 @@ Introduce the family app: parents assign chores, children submit their work, par
 
 - Confirmed in the sibling Mobile and Backend projects: family profiles, chores, photo submissions and parent approval, stars, reward redemption, reminders, achievements, and the virtual pet Bông. Pet stages unlock at best streaks of 3, 30, and 101 days with parent-approved submissions.
 - This landing page supports Vietnamese and English, as requested by the user.
-- Primary calls to action lead to the app introduction on the same page. Store URLs will be supplied later.
+- Primary calls to action download the user-provided Android APK hosted on Expo EAS. The secondary action opens the interactive app introduction. Store URLs and an iOS download link have not been provided.
 - No customer testimonials, user counts, store availability, prices, advertising guarantees, or public support address have been provided.
 
 ## Brand Commitments
