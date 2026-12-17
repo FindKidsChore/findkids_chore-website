@@ -16,7 +16,7 @@ Introduce the family app: parents assign chores, children submit their work, par
 
 ## Capabilities and Constraints
 
-- Confirmed in the sibling Mobile and Backend projects: family profiles, chores, photo submissions and parent approval, stars, reward redemption, reminders, and achievements.
+- Confirmed in the sibling Mobile and Backend projects: family profiles, chores, photo submissions and parent approval, stars, reward redemption, reminders, achievements, and the virtual pet Bông. Pet stages unlock at best streaks of 3, 30, and 101 days with parent-approved submissions.
 - This landing page supports Vietnamese and English, as requested by the user.
 - Primary calls to action lead to the app introduction on the same page. Store URLs will be supplied later.
 - No customer testimonials, user counts, store availability, prices, advertising guarantees, or public support address have been provided.
@@ -29,6 +29,7 @@ FindKids Chore is the product name. Use the existing Mobile app logo. The user e
 
 - App logo: sibling Mobile project, assets/icon.png.
 - Achievement images: sibling Mobile project, assets/achievements/.
+- Pet animations: sibling Mobile project, assets/lottie/be-bong/; reused unchanged in the Pets walkthrough, with reduced-motion support and an animation pause control.
 - Source reference: NeatKid, inspected at desktop and mobile sizes. It is a visual reference, not evidence for FindKids Chore claims.
 - Interface previews on this page use illustrative family and task data and must be labeled as previews.
 

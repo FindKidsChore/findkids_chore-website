@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { copy, type Language, type LandingCopy } from "./copy";
+import { PetPreview } from "./pet-preview";
 
 type IconName =
   | "star"
@@ -24,6 +25,7 @@ type IconName =
   | "film"
   | "tree"
   | "clock"
+  | "paw"
   | "heart";
 const paths: Record<IconName, ReactNode> = {
   star: (
@@ -100,6 +102,15 @@ const paths: Record<IconName, ReactNode> = {
     <>
       <circle cx="12" cy="12" r="9" />
       <path d="M12 7v5l3 2" />
+    </>
+  ),
+  paw: (
+    <>
+      <ellipse cx="5" cy="8" rx="2" ry="2.7" transform="rotate(-25 5 8)" />
+      <ellipse cx="10" cy="5" rx="2" ry="2.7" />
+      <ellipse cx="16" cy="5" rx="2" ry="2.7" />
+      <ellipse cx="21" cy="9" rx="2" ry="2.7" transform="rotate(25 21 9)" />
+      <path d="M5.5 17c0-2 2-3 3-5 2-3 5-3 7 0 1 2 3 3 3 5 0 3-3 4-6.5 2.5C8.5 21 5.5 20 5.5 17Z" />
     </>
   ),
   heart: (
@@ -650,17 +661,21 @@ export function LandingPage({ language }: { language: Language }) {
                   onClick={() => setDemo(index)}
                   onKeyDown={(event) => {
                     let next = index;
-                    if (event.key === "ArrowRight") next = (index + 1) % 3;
-                    else if (event.key === "ArrowLeft") next = (index + 2) % 3;
+                    const count = text.demoTabs.length;
+                    if (event.key === "ArrowRight") next = (index + 1) % count;
+                    else if (event.key === "ArrowLeft")
+                      next = (index + count - 1) % count;
                     else if (event.key === "Home") next = 0;
-                    else if (event.key === "End") next = 2;
+                    else if (event.key === "End") next = count - 1;
                     else return;
                     event.preventDefault();
                     setDemo(next);
                     document.getElementById(`demo-tab-${next}`)?.focus();
                   }}
                 >
-                  <Icon name={(["home", "gift", "star"] as const)[index]} />
+                  <Icon
+                    name={(["home", "gift", "star", "paw"] as const)[index]}
+                  />
                   {label}
                 </button>
               ))}
@@ -693,7 +708,7 @@ export function LandingPage({ language }: { language: Language }) {
                     </div>
                     <RewardGrid text={text} />
                   </>
-                ) : (
+                ) : demo === 2 ? (
                   <div className="badge-collection">
                     {badgeFiles.map((file, index) => (
                       <div className="badge-item" key={file}>
@@ -707,6 +722,8 @@ export function LandingPage({ language }: { language: Language }) {
                       </div>
                     ))}
                   </div>
+                ) : (
+                  <PetPreview text={text.pet} />
                 )}
               </div>
             </div>

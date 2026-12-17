@@ -15,6 +15,18 @@
     "origin": "FINDKIDS_CHORE-MOBILE/assets/achievements/07-midas-touch-achievement.png",
     "processing": "Resized within 280x280 and converted to WebP; existing project artwork."
   },
+  "pets/be-bong-phrase1.json": {
+    "origin": "FINDKIDS_CHORE-MOBILE/assets/lottie/be-bong/be-bong-phrase1.json",
+    "processing": "Unchanged original Lottie animation with embedded project artwork; stage unlocked at a 3-day streak."
+  },
+  "pets/be-bong-phrase2.json": {
+    "origin": "FINDKIDS_CHORE-MOBILE/assets/lottie/be-bong/be-bong-phrase2.json",
+    "processing": "Unchanged original Lottie animation with embedded project artwork; stage unlocked at a 30-day streak."
+  },
+  "pets/be-bong-phrase3.json": {
+    "origin": "FINDKIDS_CHORE-MOBILE/assets/lottie/be-bong/be-bong-phrase3.json",
+    "processing": "Unchanged original Lottie animation with embedded project artwork; stage unlocked at a 101-day streak."
+  },
   "fonts/nunito-variable.ttf": {
     "origin": "https://github.com/google/fonts/tree/main/ofl/nunito",
     "license": "SIL Open Font License 1.1; see fonts/OFL-Nunito.txt."

@@ -1,0 +1,2 @@
+# Preserve original Mobile animation assets, including embedded artwork.
+public/pets/*.json

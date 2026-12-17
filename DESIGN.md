@@ -199,6 +199,8 @@ Buttons and FAQ cards use 16px corners; smaller controls use 12px; reward cards 
 
 **FAQ — calm expanding cards.** Native details elements use 16px corners, 24px summary padding, and a chevron that rotates when open. The open background is #eef5df; mobile summary padding is 20px.
 
+**Pet walkthrough — Bông as a companion.** The fourth exploration tab uses a #f5edf6 surface with #654265 text and the original Mobile Lottie artwork. Visitors can preview the 3-, 30-, and 101-day streak stages. Load the player only when this tab opens; pause when offscreen or hidden, respect reduced motion, and provide a pause control. The four main tabs form a two-column grid on mobile and retain arrow/Home/End keyboard navigation.
+
 **Phone ensemble — the signature illustration.** Five layered devices show family, chore creation, chores, rewards, and wallet previews. A taller center phone sits above a warm concentric ring; a paper-colored bottom fade blends the composition into the next section. Illustrative previews have an explicit caption.
 
 All interactive controls share a 3px deep green focus outline with 5px offset. Disabled buttons use 0.5 opacity and the default cursor. The center-phone entrance runs 0.9s with cubic-bezier(0.16, 1, 0.3, 1); hover transitions typically last 0.2–0.25s. Reduced motion disables animations, transitions, and smooth scrolling. No input or error component is established by this landing page; mock form fields are illustration.

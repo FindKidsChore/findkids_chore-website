@@ -1177,6 +1177,108 @@ button.chore-row:hover {
 .demo-panel-2 {
   background: #edf0fc;
 }
+.demo-panel-3 {
+  background: #f5edf6;
+}
+.demo-panel-3 .demo-copy > p {
+  color: #6c536c;
+}
+.demo-panel-3 .demo-copy .sample-label {
+  color: #735973;
+}
+.pet-preview {
+  max-width: 400px;
+  margin-inline: auto;
+  text-align: center;
+  color: #654265;
+}
+.pet-greeting {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+}
+.pet-artwork {
+  width: min(100%, 320px);
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+}
+.pet-animation {
+  width: 190%;
+  height: 190%;
+  position: absolute;
+  top: 53%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.pet-load-state {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background: #f5edf6;
+  font-size: 15px;
+}
+.pet-load-state button {
+  min-height: 44px;
+  padding: 8px 14px;
+  color: inherit;
+  background: white;
+  border: 1px solid #b497b4;
+  border-radius: 12px;
+}
+.pet-name {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 900;
+  color: #493249;
+}
+.pet-stage {
+  margin: 4px 0 22px;
+  font-size: 16px;
+}
+.pet-milestones {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.pet-milestones button {
+  min-height: 48px;
+  padding: 10px 8px;
+  border: 1px solid #b497b4;
+  border-radius: 12px;
+  background: transparent;
+  color: #654265;
+  font-size: 13px;
+  font-weight: 800;
+}
+.pet-milestones button[aria-pressed="true"] {
+  background: #704970;
+  border-color: #704970;
+  color: white;
+}
+.pet-milestones button:hover {
+  border-color: #493249;
+}
+.pet-hint {
+  margin: 14px 0 0;
+  font-size: 13px;
+}
+.pet-motion-toggle {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: #654265;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .demo-copy h3 {
   font-size: 35px;
   font-weight: 900;
@@ -1709,13 +1811,18 @@ button.chore-row:hover {
     margin-top: 18px;
   }
   .demo-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    max-width: 380px;
     gap: 2px;
     padding: 5px;
     margin-bottom: 24px;
   }
   .demo-tabs button {
+    justify-content: center;
     padding: 10px 12px;
-    font-size: 12px;
+    font-size: 14px;
     gap: 6px;
   }
   .demo-tabs button .icon {
@@ -1842,15 +1949,14 @@ button.chore-row:hover {
     padding-inline: 13px;
     font-size: 12px;
   }
-  .demo-tabs button {
-    padding-inline: 8px;
-    font-size: 11px;
-  }
   .stack-item strong {
     font-size: 13px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .pet-motion-toggle {
+    display: none;
+  }
   html {
     scroll-behavior: auto;
   }

@@ -1,86 +1,97 @@
-# FindKids Chore - Web Application
+# FindKids Chore Web
 
-Chào mừng bạn đến với Repository Web của dự án **FindKids Chore**. Đây là ứng dụng quản lý dành cho nền tảng Web, được xây dựng hoàn toàn bằng **Next.js** và **Tailwind CSS**.
+Landing page song ngữ Việt–Anh giới thiệu ứng dụng FindKids Chore: phụ huynh giao việc, bé gửi kết quả, phụ huynh duyệt và bé tích sao đổi thưởng. Website hiện tập trung vào giới thiệu sản phẩm và trải nghiệm minh họa.
 
-## 🏗 Kiến trúc Hệ thống (Architecture)
+Website: [Tiếng Việt](https://finkidschore.site/vi) · [English](https://finkidschore.site/en).
 
-Dự án này là một ứng dụng Web độc lập (Standalone), thiết kế để cung cấp giao diện quản lý nhanh chóng, trực quan cho hệ thống FindKids Chore.
+## Nội dung hiện có
 
-- Sử dụng framework **Next.js** (App Router) để mang lại hiệu suất tối ưu và tối ưu hóa SEO.
-- Sử dụng **Tailwind CSS (v4)** để thiết kế giao diện linh hoạt, dễ dàng bảo trì và mở rộng.
+- Giới thiệu nhiệm vụ việc nhà, phần thưởng và sự đồng hành của gia đình.
+- Khu khám phá gồm bốn tab: **Nhiệm vụ / Chores**, **Phần thưởng / Rewards**, **Huy hiệu / Badges**, **Thú cưng / Pets**.
+- Tab nhiệm vụ cho phép đánh dấu để xem tiến độ minh họa; tab huy hiệu dùng hình từ dự án Mobile.
+- Tab thú cưng dùng hình động **Bé Bông** từ Mobile, cho xem ba giai đoạn tương ứng chuỗi **3, 30 và 101 ngày**. Có nút tạm dừng/phát; tôn trọng cài đặt giảm chuyển động, tạm dừng khi hình ra ngoài vùng nhìn hoặc tab trình duyệt bị ẩn. Player và hình động chỉ tải khi mở tab thú cưng.
+- Giao diện responsive, menu mobile, FAQ đóng/mở và điều hướng tab bằng phím mũi tên, Home, End.
+- Chuyển ngôn ngữ từ menu hoặc footer về đầu trang qua `#top`.
 
-## 🚀 Công nghệ sử dụng
+Toàn bộ dữ liệu trong khu khám phá là minh họa, không gọi Backend để thay đổi tài khoản thật. Nút chính dẫn đến phần giới thiệu ứng dụng trên cùng trang; liên kết tải Android/iOS sẽ được bổ sung sau. Trang Admin quản lý AI/LiveKit chưa triển khai; đề xuất được lưu trong [kế hoạch quản lý tích hợp](docs/plans/admin-integrations-management-plan.md).
 
-- **Framework**: [Next.js (v16)](https://nextjs.org/)
-- **UI & Styling**: [Tailwind CSS (v4)](https://tailwindcss.com/)
-- **Ngôn ngữ**: TypeScript
-- **Code Quality**: ESLint, Prettier, Husky & Lint-staged
+## Công nghệ
 
-## 📂 Cấu trúc thư mục
+- Next.js 16.5.2, App Router, React 19.2.4 và TypeScript.
+- Tailwind CSS v4, CSS riêng cho landing page và font Nunito tự lưu trữ.
+- Lottie Web 5.13.0 để phát hình động thú cưng.
+- ESLint, Prettier, Husky, lint-staged và Commitlint.
 
-```text
-.
-├── src/
-│   └── app/         # Chứa các Route và Page của Next.js (App Router)
-├── public/          # Chứa các tệp tĩnh (hình ảnh, icon...)
-├── next.config.ts   # Cấu hình Next.js
-├── postcss.config.mjs # Cấu hình PostCSS cho Tailwind
-└── package.json     # Cấu hình dependencies
-```
+## Chạy local
 
-## 🛠 Hướng dẫn chạy dự án (Development)
-
-### Yêu cầu môi trường
-
-- Node.js 22.x
-- npm (>= 10)
-
-### 1. Cài đặt các gói phụ thuộc
-
-Tại thư mục gốc của dự án, mở Terminal / Command Prompt và chạy lệnh:
+Yêu cầu **Node.js 22.x** và npm 10 trở lên. Tại thư mục Web:
 
 ```bash
-npm install
-```
-
-_(Lưu ý: Nếu bạn sử dụng Windows PowerShell và gặp lỗi `Execution Policies`, hãy chuyển sang dùng **Command Prompt (cmd)** hoặc **Git Bash** để chạy lệnh `npm install`)._
-
-### 2. Cấu hình biến môi trường
-
-Nếu dự án yêu cầu kết nối với Backend, hãy tạo file `.env.local` (dựa trên `.env.example` nếu có) và cấu hình địa chỉ API phù hợp:
-
-```env
-NEXT_PUBLIC_API_URL=http://localhost:3000
-```
-
-### 3. Khởi chạy Ứng dụng
-
-Khởi động server phát triển cục bộ bằng lệnh:
-
-```bash
+npm ci
 npm run dev
 ```
 
-Sau đó, mở [http://localhost:5572](http://localhost:5572) để xem ứng dụng. Cả `npm run dev` và `npm start` đều dùng cổng Web `5572` mặc định; `npm start` cần chạy `npm run build` trước.
+Mở [http://localhost:5572](http://localhost:5572). Đường dẫn `/` chuyển tới `/vi`; `/vi` và `/en` là hai ngôn ngữ được hỗ trợ, locale khác trả về 404.
 
-### 4. Build dự án (Production)
+Trên Windows, dừng server Web trước khi chạy lại `npm ci` để tránh khóa file dependency native. Nếu PowerShell chặn `npm.ps1`, có thể dùng `npm.cmd` với cùng tham số.
 
-Để build ứng dụng sẵn sàng triển khai lên môi trường Production, chạy:
+| Lệnh            | Chức năng                                 |
+| --------------- | ----------------------------------------- |
+| `npm run dev`   | Chạy server phát triển ở cổng `5572`      |
+| `npm run lint`  | Kiểm tra ESLint                           |
+| `npm run build` | Tạo bản production và kiểm tra TypeScript |
+| `npm start`     | Chạy bản đã build ở cổng `5572`           |
+
+Để kiểm tra bản production tại local, dừng server phát triển rồi chạy:
 
 ```bash
+npm run lint
 npm run build
+npm start
 ```
 
-Sau đó khởi chạy server production bằng:
+## Biến môi trường
 
-```bash
-npm run start
+Landing page hiện **không cần Backend hoặc biến môi trường để hoạt động**. Ba tên biến đã được ghi nhận cho kế hoạch tích hợp API sau này:
+
+| Biến          | Mục đích dự kiến, chưa được mã nguồn sử dụng                    |
+| ------------- | --------------------------------------------------------------- |
+| `ENV`         | Chọn Backend dev hoặc production; đề xuất quy ước `dev` / `pro` |
+| `API_URL_DEV` | URL Backend phát triển/Staging                                  |
+| `API_URL_PRO` | URL Backend production                                          |
+
+Các biến này dự kiến chỉ dùng phía server Next.js. Không commit `.env`, không đặt khóa AI/LiveKit vào `NEXT_PUBLIC_*`. Chi tiết cấu hình Preview/Production nằm trong [hướng dẫn Vercel](docs/deployment/vercel.md#biến-môi-trường).
+
+## Cấu trúc chính
+
+```text
+src/
+├── app/
+│   ├── (entry)/                # Route / chuyển tới /vi
+│   ├── [locale]/              # Trang và metadata theo ngôn ngữ
+│   └── globals.css
+└── components/landing/
+    ├── copy.ts                # Nội dung Việt–Anh
+    ├── landing-page.tsx       # Landing page và khu khám phá
+    ├── landing.css            # Giao diện và responsive
+    └── pet-preview.tsx        # Hình động Bông và chọn giai đoạn
+public/
+├── achievements/              # Hình huy hiệu
+├── brand/                     # Logo ứng dụng
+├── fonts/                     # Nunito và giấy phép
+├── pets/                      # Ba Lottie JSON gốc từ Mobile
+└── asset-origins.json          # Nguồn và cách xử lý asset
+docs/
+├── deployment/vercel.md
+└── plans/admin-integrations-management-plan.md
 ```
+
+Nội dung sản phẩm được ghi trong [PRODUCT.md](PRODUCT.md), quy ước thiết kế trong [DESIGN.md](DESIGN.md). Các file `public/pets/*.json` được giữ nguyên từ Mobile và loại khỏi Prettier để công cụ định dạng không ghi lại asset.
 
 ## Triển khai Vercel
 
-Dự án có `vercel.json` cho Next.js, dùng Node.js 22.x, cài dependencies bằng `HUSKY=0 npm ci` và build bằng `npm run build`. Commit cả `package-lock.json` để Vercel cài đúng phiên bản.
+Repository có `vercel.json`: framework Next.js, cài dependencies bằng `HUSKY=0 npm ci`, build bằng `npm run build`. Commit `package-lock.json` cùng manifest. Dùng thư mục gốc repository làm Root Directory và giữ Output Directory mặc định của Next.js.
 
-Hướng dẫn chọn Root Directory, biến môi trường và kiểm tra sau triển khai nằm trong [docs/deployment/vercel.md](docs/deployment/vercel.md).
+Vercel phục vụ qua tên miền HTTPS; cổng `5572` chỉ dành cho local, không cấu hình Vercel chạy `npm start`. Xem [hướng dẫn triển khai](docs/deployment/vercel.md) để cấu hình project và môi trường.
 
-Cổng `5572` dùng cho chạy local. Vercel phục vụ ứng dụng qua tên miền HTTPS và không chạy server `npm start` trên cổng này.
+Sau mỗi deployment, kiểm tra `/`, `/vi`, `/en`, chuyển ngôn ngữ, menu mobile, bốn tab khám phá, hình Bông ở cả ba giai đoạn, nút tạm dừng/phát và FAQ. Kiểm tra thêm Console và hiển thị trên desktop/mobile.
