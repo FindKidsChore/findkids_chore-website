@@ -499,7 +499,7 @@ export function LandingPage({ language }: { language: Language }) {
           <div className="header-actions">
             <div className="language-switch" aria-label={text.language}>
               <Link
-                href="/vi"
+                href="/vi#top"
                 lang="vi"
                 hrefLang="vi"
                 aria-current={language === "vi" ? "page" : undefined}
@@ -508,7 +508,7 @@ export function LandingPage({ language }: { language: Language }) {
               </Link>
               <span aria-hidden="true" />
               <Link
-                href="/en"
+                href="/en#top"
                 lang="en"
                 hrefLang="en"
                 aria-current={language === "en" ? "page" : undefined}
@@ -551,7 +551,7 @@ export function LandingPage({ language }: { language: Language }) {
         )}
       </header>
       <main id="main">
-        <section className="hero" aria-labelledby="hero-title">
+        <section id="top" className="hero" aria-labelledby="hero-title">
           <div className="hero-halo" aria-hidden="true" />
           <div className="container hero-inner">
             <h1 id="hero-title">
@@ -780,10 +780,10 @@ export function LandingPage({ language }: { language: Language }) {
               </div>
               <div>
                 <h3>{text.language}</h3>
-                <Link href="/vi" hrefLang="vi" lang="vi">
+                <Link href="/vi#top" hrefLang="vi" lang="vi">
                   Tiếng Việt
                 </Link>
-                <Link href="/en" hrefLang="en" lang="en">
+                <Link href="/en#top" hrefLang="en" lang="en">
                   English
                 </Link>
               </div>
